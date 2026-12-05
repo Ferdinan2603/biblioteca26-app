@@ -1,0 +1,5 @@
+﻿# App Biblioteca 26 - dependencias
+flet>=0.80.0
+pyodbc>=5.0.0
+openpyxl>=3.1.0
+xlrd>=2.0.1
